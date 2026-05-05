@@ -1,0 +1,1888 @@
+{
+  "source": {
+    "file": "Scoreboard Test.xlsx",
+    "sheet": "SCOREBOARD",
+    "currency": "CAD",
+    "weeks_count": 3,
+    "metrics_count": 124
+  },
+  "metric_metadata": {
+    "total_revenue_all_services": {
+      "label": "Total Revenue - All Services",
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J",
+      "unit": "currency",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "total_product_revenue_all_services": {
+      "label": "Total Product Revenue - All Services",
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J",
+      "unit": "currency",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "theraguns_sold": {
+      "label": "Theraguns Sold (#)",
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J",
+      "unit": "count",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "pillows": {
+      "label": "Pillows",
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "custom_knee_brace": {
+      "label": "Custom Knee Brace",
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "orthotics": {
+      "label": "Orthotics",
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "total_payments_all_services": {
+      "label": "Total Payments - All Services",
+      "focus": "Collection",
+      "source": "EMR",
+      "role": "J",
+      "unit": "currency",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "revenue_collected_4_wk_avg": {
+      "label": "Revenue Collected (4 wk avg)",
+      "focus": "Collection",
+      "source": "Ratio",
+      "role": "J",
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "ar_gt_90_days": {
+      "label": "AR > 90 days",
+      "focus": "Collection",
+      "source": "EMR",
+      "role": "J",
+      "unit": "currency",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "total_ar": {
+      "label": "Total AR",
+      "focus": "Collection",
+      "source": "EMR",
+      "role": "J",
+      "unit": "currency",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "online_bookings_via_jane": {
+      "label": "Online Bookings Via Jane",
+      "focus": "Bookings",
+      "source": "EMR",
+      "role": "J",
+      "unit": "count",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "consult_requests": {
+      "label": "Consult Requests",
+      "focus": "Marketing",
+      "source": "Form",
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "consults_turned_ax": {
+      "label": "Consults turned Ax",
+      "focus": "Marketing",
+      "source": "EMR",
+      "role": null,
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "total_ax_all_services": {
+      "label": "Total Ax - All Services",
+      "focus": "Marketing",
+      "source": "EMR",
+      "role": "J",
+      "unit": "count",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "ax_4_week_avg": {
+      "label": "Ax 4 Week Avg",
+      "focus": "Marketing",
+      "source": "GS",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "of_rx_clinic_wide": {
+      "label": "# of Rx (Clinic Wide)",
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J",
+      "unit": "count",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "clinic_pva": {
+      "label": "Clinic PVA",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "ratio",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "cross_referral_ax_total": {
+      "label": "CROSS REFERRAL AX (Total)",
+      "focus": "Caseload",
+      "source": "NAR",
+      "role": "Nicole",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "submitted": {
+      "label": "Submitted",
+      "focus": "Treatment Plan",
+      "source": "Jane",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "unsubmitted": {
+      "label": "Unsubmitted",
+      "focus": "Treatment Plan",
+      "source": "Jane",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "cancelled_total_ax": {
+      "label": "Cancelled Total Ax",
+      "focus": "New Clients",
+      "source": "EMR",
+      "role": "J",
+      "unit": "count",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "cancelled_ax_online": {
+      "label": "Cancelled Ax (Online)",
+      "focus": "Online",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "cancelled_ax_online_pct": {
+      "label": "Cancelled Ax Online %",
+      "focus": "Online",
+      "source": "EMR",
+      "role": "J",
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "cancelled_online_ax_winback": {
+      "label": "Cancelled Online Ax WINBACK",
+      "focus": "Online",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "cancellation_pct": {
+      "label": "Cancellation %",
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J",
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "of_fall_offs_total": {
+      "label": "# of Fall Offs (Total)",
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J",
+      "unit": "count",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "fall_off_pct_called": {
+      "label": "Fall Off % Called",
+      "focus": "Caseload",
+      "source": "Tracker",
+      "role": "Nicole",
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "fb_reviews": {
+      "label": "FB Reviews",
+      "focus": "Marketing",
+      "source": "Facebook",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "google_reviews": {
+      "label": "Google Reviews",
+      "focus": "Marketing",
+      "source": "Google",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "total_calls_5530": {
+      "label": "Total Calls (5530)",
+      "focus": "Phone",
+      "source": "CallHero",
+      "role": "J",
+      "unit": "count",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "Phone Performance"
+    },
+    "missed_calls": {
+      "label": "Missed Calls",
+      "focus": "Phone",
+      "source": "CallHero",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "Phone Performance"
+    },
+    "answer_rate": {
+      "label": "Answer Rate",
+      "focus": "Answer",
+      "source": "CallHero",
+      "role": "J",
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "Phone Performance"
+    },
+    "booking_rate": {
+      "label": "Booking Rate",
+      "focus": "Book",
+      "source": "CallHero",
+      "role": "J",
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "Phone Performance"
+    },
+    "nbo": {
+      "label": "NBO",
+      "focus": "Phone",
+      "source": "CallHero",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "Phone Performance"
+    },
+    "dnb": {
+      "label": "DNB",
+      "focus": "Phone",
+      "source": "CallHero",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "Phone Performance"
+    },
+    "winback_ax_only": {
+      "label": "Winback (Ax Only)",
+      "focus": "Phone",
+      "source": "CallHero",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "Phone Performance"
+    },
+    "nar_collected_at_ax": {
+      "label": "NAR Collected at Ax",
+      "focus": "Tx Plan",
+      "source": "NAR",
+      "role": "J",
+      "unit": "currency",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "nar_pct_collected_at_ax": {
+      "label": "NAR % Collected at Ax",
+      "focus": "Tx Plan",
+      "source": "Formula",
+      "role": "J",
+      "unit": "percent",
+      "target": {
+        "value": 1.0,
+        "note": "100% Target"
+      },
+      "section": null
+    },
+    "average_prescribed": {
+      "label": "Average Prescribed",
+      "focus": "Tx Plan",
+      "source": "NAR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "booked_prescribed_pct_total": {
+      "label": "Booked:Prescribed % (Total)",
+      "focus": "Tx Plan",
+      "source": "Formula",
+      "role": "J",
+      "unit": "percent",
+      "target": {
+        "value": 0.75,
+        "note": "Target = 75%"
+      },
+      "section": null
+    },
+    "of_tx_plan_given": {
+      "label": "# of Tx Plan Given",
+      "focus": "Tx Plan",
+      "source": "NAR",
+      "role": "J",
+      "unit": "count",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "pct_tx_plan_used": {
+      "label": "% Tx Plan Used",
+      "focus": "Tx Plan",
+      "source": "NAR",
+      "role": "J",
+      "unit": "percent",
+      "target": {
+        "value": 0.8,
+        "note": "Target = 80%"
+      },
+      "section": null
+    },
+    "nps_collected_at_ax": {
+      "label": "NPS Collected at Ax",
+      "focus": "Satisfaction",
+      "source": "NPS",
+      "role": "BETH",
+      "unit": "currency",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "nps_pct_collected_at_ax": {
+      "label": "NPS % Collected at Ax",
+      "focus": "Satisfaction",
+      "source": "Formula",
+      "role": "BETH",
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "follow_up_won": {
+      "label": "Follow-up won",
+      "focus": "Rapport",
+      "source": "Tracker",
+      "role": "BETH",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "dropped_clients_won": {
+      "label": "Dropped Clients won",
+      "focus": "Commitment",
+      "source": "Tracker",
+      "role": "BETH",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "nar_submission": {
+      "label": "NAR Submission",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "nar_percentage": {
+      "label": "NAR Percentage",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "shockwave_alone": {
+      "label": "Shockwave Alone",
+      "focus": null,
+      "source": "EMR",
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "shockwave_pt": {
+      "label": "Shockwave + PT",
+      "focus": null,
+      "source": "EMR",
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "total_shockwave_revenue": {
+      "label": "Total Shockwave Revenue",
+      "focus": null,
+      "source": "EMR",
+      "role": null,
+      "unit": "currency",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "total_patient_database": {
+      "label": "Total Patient Database",
+      "focus": "Beth",
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "total_active_patients": {
+      "label": "Total Active Patients",
+      "focus": "Paula",
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "calls_made_by_other_clinicians": {
+      "label": "Calls made by Other Clinicians",
+      "focus": "Tracy",
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "ahs_active_clients": {
+      "label": "AHS active clients",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "total_active_called": {
+      "label": "Total Active Called",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "discovery_booked": {
+      "label": "Discovery Booked",
+      "focus": "Tracy",
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "md_faxees_sent": {
+      "label": "MD faxees sent",
+      "focus": "Tracy",
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "md_s_called": {
+      "label": "MD's called",
+      "focus": "Paula",
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "emails_sent": {
+      "label": "Emails Sent",
+      "focus": "Paula",
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "open_rate": {
+      "label": "Open Rate",
+      "focus": "Paula",
+      "source": null,
+      "role": null,
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "email_responses": {
+      "label": "Email Responses",
+      "focus": "Paula",
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "beth_outgoing_calls": {
+      "label": "Beth Outgoing Calls",
+      "focus": "Beth",
+      "source": "OBJECTIONS",
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "beth_incoming_calls": {
+      "label": "Beth incoming Calls",
+      "focus": "Beth",
+      "source": "HOOKS",
+      "role": "DISOVERY calls",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "total_calls": {
+      "label": "Total Calls",
+      "focus": "Beth",
+      "source": null,
+      "role": null,
+      "unit": "count",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "discovery_call_booked": {
+      "label": "Discovery Call Booked",
+      "focus": "Beth",
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "conversion_by": {
+      "label": "Conversion",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "discovery_call_delivered": {
+      "label": "Discovery Call Delivered",
+      "focus": "Tracy+Paula",
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "paid_virtual_delivered": {
+      "label": "Paid Virtual Delivered",
+      "focus": "Paula",
+      "source": null,
+      "role": "innocare",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "virtual_revenue": {
+      "label": "Virtual Revenue",
+      "focus": "Beth",
+      "source": null,
+      "role": null,
+      "unit": "currency",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "per_visit": {
+      "label": "$$/Visit",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "currency",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "conversion_cd": {
+      "label": "Conversion",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "in_person_visit": {
+      "label": "In-Person Visit",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "md_f_per_u_post_vv_tx_calls": {
+      "label": "MD F/U post VV tx calls",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "currency",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "pt_total_revenue": {
+      "label": "PT Total Revenue",
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J",
+      "unit": "currency",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "PT"
+    },
+    "pt_ax": {
+      "label": "PT Ax",
+      "focus": "Marketing",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": "Formula"
+      },
+      "section": "PT"
+    },
+    "pt_tx": {
+      "label": "PT Tx",
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": 426,
+        "note": null
+      },
+      "section": "PT"
+    },
+    "pt_ahs_ax": {
+      "label": "PT AHS Ax",
+      "focus": "AHS",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "PT"
+    },
+    "pct_of_total_ax_ahs": {
+      "label": "% of Total Ax (AHS)",
+      "focus": "AHS",
+      "source": "EMR",
+      "role": "J",
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "PT"
+    },
+    "pt_ahs_tx_total": {
+      "label": "PT AHS Tx (Total)",
+      "focus": "AHS",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "PT"
+    },
+    "pt_ahs_ax_hip_and_knee_class": {
+      "label": "PT AHS Ax (Hip&Knee Class)",
+      "focus": "AHS",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "PT"
+    },
+    "pt_ahs_tx_hip_and_knee_class": {
+      "label": "PT AHS Tx (Hip&Knee Class)",
+      "focus": "AHS",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "PT"
+    },
+    "pt_pva_4_wk_avg": {
+      "label": "PVA (4 wk avg)",
+      "focus": "Commitment",
+      "source": "Formula",
+      "role": "J",
+      "unit": "ratio",
+      "target": {
+        "value": 213,
+        "note": null
+      },
+      "section": "PT"
+    },
+    "pt_available_appts": {
+      "label": "PT Available appts",
+      "focus": "Caseload",
+      "source": "Estimate",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": 2,
+        "note": "Single (2/hr) Team (4/hr )"
+      },
+      "section": "PT"
+    },
+    "pt_total_available_hours_total": {
+      "label": "PT Total Available Hours (Total)",
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J",
+      "unit": "hours",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "PT"
+    },
+    "pt_total_available_hours_pt_only": {
+      "label": "PT Total Available Hours (PT only)",
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J",
+      "unit": "hours",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "PT"
+    },
+    "pt_total_booked_hours": {
+      "label": "PT Total BOOKED hours",
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J",
+      "unit": "hours",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "PT"
+    },
+    "pt_arrived_appts": {
+      "label": "PT Arrived appts",
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "PT"
+    },
+    "utilization_with_kines": {
+      "label": "Utilization (With Kines)",
+      "focus": "Caseload",
+      "source": "Formula",
+      "role": "J",
+      "unit": "percent",
+      "target": {
+        "value": 0.6,
+        "note": "Target = 60%"
+      },
+      "section": "PT"
+    },
+    "utilization_without_kines": {
+      "label": "Utilization (Without Kines)",
+      "focus": "Caseload",
+      "source": "Formula",
+      "role": "J",
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "PT"
+    },
+    "pt_tp_given": {
+      "label": "PT TP Given",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "PT"
+    },
+    "pt_tp_utilization": {
+      "label": "TP Utilization",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "PT"
+    },
+    "rmt_total_revenue": {
+      "label": "RMT Total Revenue",
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J",
+      "unit": "currency",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "RMT"
+    },
+    "rmt_ax": {
+      "label": "RMT Ax",
+      "focus": "Marketing",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": 3062.5,
+        "note": null
+      },
+      "section": "RMT"
+    },
+    "rmt_tx": {
+      "label": "RMT Tx",
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "RMT"
+    },
+    "rmt_pva_4_wk_avg": {
+      "label": "PVA (4 wk avg)",
+      "focus": "Commitment",
+      "source": "Formula",
+      "role": "J",
+      "unit": "ratio",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "RMT"
+    },
+    "rmt_available_slots": {
+      "label": "RMT Available slots",
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "RMT"
+    },
+    "rmt_hours_available": {
+      "label": "RMT Hours Available",
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J",
+      "unit": "hours",
+      "target": {
+        "value": 32,
+        "note": "Total Available = 32"
+      },
+      "section": "RMT"
+    },
+    "rmt_booked_hours": {
+      "label": "RMT BOOKED hours",
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J",
+      "unit": "hours",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "RMT"
+    },
+    "rmt_arrived_slots": {
+      "label": "RMT Arrived slots",
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "RMT"
+    },
+    "rmt_utilization": {
+      "label": "Utilization",
+      "focus": "Caseload",
+      "source": "Formula",
+      "role": "J",
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "RMT"
+    },
+    "rmt_tp_given": {
+      "label": "RMT TP Given",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "RMT"
+    },
+    "rmt_tp_utilization": {
+      "label": "TP Utilization",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "RMT"
+    },
+    "chiro_total_revenue": {
+      "label": "CHIRO Total Revenue",
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J",
+      "unit": "currency",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "CHIRO"
+    },
+    "chiro_ax": {
+      "label": "CHIRO Ax",
+      "focus": "Marketing",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "CHIRO"
+    },
+    "chiro_tx": {
+      "label": "CHIRO Tx",
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "CHIRO"
+    },
+    "chiro_pva_4_wk_avg": {
+      "label": "PVA (4 wk avg)",
+      "focus": "Commitment",
+      "source": "Formula",
+      "role": "J",
+      "unit": "ratio",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "CHIRO"
+    },
+    "chiro_available_slots": {
+      "label": "CHIRO Available slots",
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "CHIRO"
+    },
+    "chiro_hours_available": {
+      "label": "Chiro Hours Available",
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J",
+      "unit": "hours",
+      "target": {
+        "value": 34,
+        "note": "Total Available = 34"
+      },
+      "section": "CHIRO"
+    },
+    "chiro_booked_hours": {
+      "label": "Chiro BOOKED hours",
+      "focus": "Caseload",
+      "source": "EMR",
+      "role": "J",
+      "unit": "hours",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "CHIRO"
+    },
+    "chiro_arrived_slots": {
+      "label": "CHIRO Arrived slots",
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "CHIRO"
+    },
+    "chiro_utilization": {
+      "label": "Utilization",
+      "focus": "Caseload",
+      "source": "Formula",
+      "role": "J",
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "CHIRO"
+    },
+    "chiro_tp_given": {
+      "label": "CHIRO TP Given",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "CHIRO"
+    },
+    "chiro_tp_utilization": {
+      "label": "TP Utilization",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "CHIRO"
+    },
+    "pelvic_health_total_revenue": {
+      "label": "Pelvic Health Total Revenue",
+      "focus": "Financial",
+      "source": "EMR",
+      "role": "J",
+      "unit": "currency",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "Pelvic Health"
+    },
+    "pelvic_health_ax": {
+      "label": "Pelvic Health Ax",
+      "focus": "Marketing",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": 1,
+        "note": "Target = 1"
+      },
+      "section": "Pelvic Health"
+    },
+    "pelvic_health_tx": {
+      "label": "Pelvic Health Tx",
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": "J",
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "Pelvic Health"
+    },
+    "pelvic_health_pva_4_wk_avg": {
+      "label": "PVA (4 wk avg)",
+      "focus": "Commitment",
+      "source": "Formula",
+      "role": "J",
+      "unit": "ratio",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "Pelvic Health"
+    },
+    "true_pva_average": {
+      "label": "True PVA Average",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "ratio",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "utilization_eg": {
+      "label": "Utilization",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": null
+    },
+    "pva_average": {
+      "label": "PVA AVERAGE",
+      "focus": null,
+      "source": null,
+      "role": null,
+      "unit": "ratio",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "Pelvic Health"
+    },
+    "pelvic_health_available_slots": {
+      "label": "Pelvic Health Available slots",
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "Pelvic Health"
+    },
+    "pelvic_health_arrived_slots": {
+      "label": "Pelvic Health Arrived slots",
+      "focus": "Commitment",
+      "source": "EMR",
+      "role": null,
+      "unit": "number",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "Pelvic Health"
+    },
+    "pelvic_health_utilization": {
+      "label": "Utilization",
+      "focus": "Caseload",
+      "source": "Formula",
+      "role": null,
+      "unit": "percent",
+      "target": {
+        "value": null,
+        "note": null
+      },
+      "section": "Pelvic Health"
+    }
+  },
+  "weeks": [
+    {
+      "week_ending": "2026-02-02",
+      "metrics": {
+        "total_revenue_all_services": 39202.17,
+        "total_product_revenue_all_services": null,
+        "theraguns_sold": null,
+        "pillows": null,
+        "custom_knee_brace": null,
+        "orthotics": null,
+        "total_payments_all_services": 40068.6,
+        "revenue_collected_4_wk_avg": 1.022101583,
+        "ar_gt_90_days": 60,
+        "total_ar": 57239.65,
+        "online_bookings_via_jane": 43,
+        "consult_requests": null,
+        "consults_turned_ax": null,
+        "total_ax_all_services": 56,
+        "ax_4_week_avg": 56,
+        "of_rx_clinic_wide": 340,
+        "clinic_pva": 6.071428571,
+        "cross_referral_ax_total": null,
+        "submitted": 599,
+        "unsubmitted": 44,
+        "cancelled_total_ax": 9,
+        "cancelled_ax_online": 0,
+        "cancelled_ax_online_pct": 0,
+        "cancelled_online_ax_winback": null,
+        "cancellation_pct": 0.1236203091,
+        "of_fall_offs_total": 103,
+        "fall_off_pct_called": null,
+        "fb_reviews": 0,
+        "google_reviews": 1217,
+        "total_calls_5530": 282,
+        "missed_calls": 16,
+        "answer_rate": 0.94,
+        "booking_rate": 0.78,
+        "nbo": 33,
+        "dnb": 7,
+        "winback_ax_only": 2,
+        "nar_collected_at_ax": 56,
+        "nar_pct_collected_at_ax": 1,
+        "average_prescribed": 3.35,
+        "booked_prescribed_pct_total": 0.5303867403,
+        "of_tx_plan_given": 38,
+        "pct_tx_plan_used": 0.6785714286,
+        "nps_collected_at_ax": null,
+        "nps_pct_collected_at_ax": null,
+        "follow_up_won": null,
+        "dropped_clients_won": null,
+        "nar_submission": null,
+        "nar_percentage": null,
+        "shockwave_alone": null,
+        "shockwave_pt": null,
+        "total_shockwave_revenue": null,
+        "total_patient_database": null,
+        "total_active_patients": null,
+        "calls_made_by_other_clinicians": null,
+        "ahs_active_clients": null,
+        "total_active_called": null,
+        "discovery_booked": null,
+        "md_faxees_sent": null,
+        "md_s_called": null,
+        "emails_sent": null,
+        "open_rate": null,
+        "email_responses": null,
+        "beth_outgoing_calls": null,
+        "beth_incoming_calls": null,
+        "total_calls": null,
+        "discovery_call_booked": null,
+        "conversion_by": null,
+        "discovery_call_delivered": null,
+        "paid_virtual_delivered": null,
+        "virtual_revenue": null,
+        "per_visit": null,
+        "conversion_cd": null,
+        "in_person_visit": null,
+        "md_f_per_u_post_vv_tx_calls": null,
+        "pt_total_revenue": 30394,
+        "pt_ax": 45,
+        "pt_tx": 273,
+        "pt_ahs_ax": 11,
+        "pct_of_total_ax_ahs": 0.2444444444,
+        "pt_ahs_tx_total": 37,
+        "pt_ahs_ax_hip_and_knee_class": 2,
+        "pt_ahs_tx_hip_and_knee_class": 6,
+        "pt_pva_4_wk_avg": 6.066666667,
+        "pt_available_appts": null,
+        "pt_total_available_hours_total": 273.5,
+        "pt_total_available_hours_pt_only": 139.25,
+        "pt_total_booked_hours": 138,
+        "pt_arrived_appts": 329,
+        "utilization_with_kines": 0.5045703839,
+        "utilization_without_kines": 0.9910233393,
+        "pt_tp_given": 38,
+        "pt_tp_utilization": 0.8444444444,
+        "rmt_total_revenue": 775.5,
+        "rmt_ax": 2,
+        "rmt_tx": 5,
+        "rmt_pva_4_wk_avg": 2.5,
+        "rmt_available_slots": null,
+        "rmt_hours_available": 8,
+        "rmt_booked_hours": 8.75,
+        "rmt_arrived_slots": 7,
+        "rmt_utilization": 1.09375,
+        "rmt_tp_given": 0,
+        "rmt_tp_utilization": 0,
+        "chiro_total_revenue": 5649.9,
+        "chiro_ax": 6,
+        "chiro_tx": 54,
+        "chiro_pva_4_wk_avg": 9,
+        "chiro_available_slots": null,
+        "chiro_hours_available": 35.25,
+        "chiro_booked_hours": 30.75,
+        "chiro_arrived_slots": 62,
+        "chiro_utilization": 0.8723404255,
+        "chiro_tp_given": 0,
+        "chiro_tp_utilization": 0,
+        "pelvic_health_total_revenue": 1215,
+        "pelvic_health_ax": 4,
+        "pelvic_health_tx": 6,
+        "pelvic_health_pva_4_wk_avg": null,
+        "true_pva_average": 5.929824561,
+        "utilization_eg": 0.8235536031,
+        "pva_average": null,
+        "pelvic_health_available_slots": null,
+        "pelvic_health_arrived_slots": null,
+        "pelvic_health_utilization": null
+      }
+    },
+    {
+      "week_ending": "2026-02-09",
+      "metrics": {
+        "total_revenue_all_services": 42360.64,
+        "total_product_revenue_all_services": null,
+        "theraguns_sold": null,
+        "pillows": null,
+        "custom_knee_brace": null,
+        "orthotics": null,
+        "total_payments_all_services": 34022.04,
+        "revenue_collected_4_wk_avg": 0.9083875359,
+        "ar_gt_90_days": 182,
+        "total_ar": 65386.72,
+        "online_bookings_via_jane": 45,
+        "consult_requests": null,
+        "consults_turned_ax": null,
+        "total_ax_all_services": 54,
+        "ax_4_week_avg": 55,
+        "of_rx_clinic_wide": 377,
+        "clinic_pva": 6.854545455,
+        "cross_referral_ax_total": null,
+        "submitted": 669,
+        "unsubmitted": 129,
+        "cancelled_total_ax": 8,
+        "cancelled_ax_online": 0,
+        "cancelled_ax_online_pct": 0,
+        "cancelled_online_ax_winback": null,
+        "cancellation_pct": 0.1149897331,
+        "of_fall_offs_total": 113,
+        "fall_off_pct_called": null,
+        "fb_reviews": 0,
+        "google_reviews": 1224,
+        "total_calls_5530": 281,
+        "missed_calls": 15,
+        "answer_rate": 0.94,
+        "booking_rate": 0.73,
+        "nbo": 26,
+        "dnb": 7,
+        "winback_ax_only": 0,
+        "nar_collected_at_ax": 56,
+        "nar_pct_collected_at_ax": 1.037037037,
+        "average_prescribed": 3.26,
+        "booked_prescribed_pct_total": 0.5433526012,
+        "of_tx_plan_given": 30,
+        "pct_tx_plan_used": 0.5555555556,
+        "nps_collected_at_ax": null,
+        "nps_pct_collected_at_ax": null,
+        "follow_up_won": null,
+        "dropped_clients_won": null,
+        "nar_submission": null,
+        "nar_percentage": null,
+        "shockwave_alone": null,
+        "shockwave_pt": null,
+        "total_shockwave_revenue": null,
+        "total_patient_database": null,
+        "total_active_patients": null,
+        "calls_made_by_other_clinicians": null,
+        "ahs_active_clients": null,
+        "total_active_called": null,
+        "discovery_booked": null,
+        "md_faxees_sent": null,
+        "md_s_called": null,
+        "emails_sent": null,
+        "open_rate": null,
+        "email_responses": null,
+        "beth_outgoing_calls": null,
+        "beth_incoming_calls": null,
+        "total_calls": null,
+        "discovery_call_booked": null,
+        "conversion_by": null,
+        "discovery_call_delivered": null,
+        "paid_virtual_delivered": null,
+        "virtual_revenue": null,
+        "per_visit": null,
+        "conversion_cd": null,
+        "in_person_visit": null,
+        "md_f_per_u_post_vv_tx_calls": null,
+        "pt_total_revenue": 36099.38,
+        "pt_ax": 47,
+        "pt_tx": 319,
+        "pt_ahs_ax": 10,
+        "pct_of_total_ax_ahs": 0.2127659574,
+        "pt_ahs_tx_total": 37,
+        "pt_ahs_ax_hip_and_knee_class": 5,
+        "pt_ahs_tx_hip_and_knee_class": 5,
+        "pt_pva_4_wk_avg": 6.434782609,
+        "pt_available_appts": null,
+        "pt_total_available_hours_total": 290.25,
+        "pt_total_available_hours_pt_only": 172.5,
+        "pt_total_booked_hours": 166.75,
+        "pt_arrived_appts": 382,
+        "utilization_with_kines": 0.5745047373,
+        "utilization_without_kines": 0.9666666667,
+        "pt_tp_given": 30,
+        "pt_tp_utilization": 0.6382978723,
+        "rmt_total_revenue": 355,
+        "rmt_ax": 1,
+        "rmt_tx": 2,
+        "rmt_pva_4_wk_avg": 2.333333333,
+        "rmt_available_slots": null,
+        "rmt_hours_available": 3.75,
+        "rmt_booked_hours": 4,
+        "rmt_arrived_slots": 3,
+        "rmt_utilization": 1.066666667,
+        "rmt_tp_given": 0,
+        "rmt_tp_utilization": 0,
+        "chiro_total_revenue": 4458.9,
+        "chiro_ax": 4,
+        "chiro_tx": 48,
+        "chiro_pva_4_wk_avg": 10.2,
+        "chiro_available_slots": null,
+        "chiro_hours_available": 28.25,
+        "chiro_booked_hours": 25.25,
+        "chiro_arrived_slots": 55,
+        "chiro_utilization": 0.8938053097,
+        "chiro_tp_given": 0,
+        "chiro_tp_utilization": 0,
+        "pelvic_health_total_revenue": 2355,
+        "pelvic_health_ax": 2,
+        "pelvic_health_tx": 17,
+        "pelvic_health_pva_4_wk_avg": 1.5,
+        "true_pva_average": 6.522522523,
+        "utilization_eg": 0.8449922379,
+        "pva_average": null,
+        "pelvic_health_available_slots": null,
+        "pelvic_health_arrived_slots": null,
+        "pelvic_health_utilization": null
+      }
+    },
+    {
+      "week_ending": "2026-02-16",
+      "metrics": {
+        "total_revenue_all_services": 40454.28,
+        "total_product_revenue_all_services": null,
+        "theraguns_sold": null,
+        "pillows": null,
+        "custom_knee_brace": null,
+        "orthotics": null,
+        "total_payments_all_services": 48464.61,
+        "revenue_collected_4_wk_avg": 1.00441053,
+        "ar_gt_90_days": 0,
+        "total_ar": 56578.43,
+        "online_bookings_via_jane": 36,
+        "consult_requests": null,
+        "consults_turned_ax": null,
+        "total_ax_all_services": 42,
+        "ax_4_week_avg": 50.66666667,
+        "of_rx_clinic_wide": 377,
+        "clinic_pva": 7.440789474,
+        "cross_referral_ax_total": null,
+        "submitted": 498,
+        "unsubmitted": 100,
+        "cancelled_total_ax": 14,
+        "cancelled_ax_online": 0,
+        "cancelled_ax_online_pct": 0,
+        "cancelled_online_ax_winback": null,
+        "cancellation_pct": 0.1707317073,
+        "of_fall_offs_total": null,
+        "fall_off_pct_called": null,
+        "fb_reviews": null,
+        "google_reviews": 1227,
+        "total_calls_5530": 255,
+        "missed_calls": 17,
+        "answer_rate": 0.93,
+        "booking_rate": 0.69,
+        "nbo": 26,
+        "dnb": 8,
+        "winback_ax_only": 0,
+        "nar_collected_at_ax": 39,
+        "nar_pct_collected_at_ax": 0.9285714286,
+        "average_prescribed": 2.87,
+        "booked_prescribed_pct_total": 0.5357142857,
+        "of_tx_plan_given": 20,
+        "pct_tx_plan_used": 0.4761904762,
+        "nps_collected_at_ax": null,
+        "nps_pct_collected_at_ax": null,
+        "follow_up_won": null,
+        "dropped_clients_won": null,
+        "nar_submission": null,
+        "nar_percentage": null,
+        "shockwave_alone": null,
+        "shockwave_pt": null,
+        "total_shockwave_revenue": null,
+        "total_patient_database": null,
+        "total_active_patients": null,
+        "calls_made_by_other_clinicians": null,
+        "ahs_active_clients": null,
+        "total_active_called": null,
+        "discovery_booked": null,
+        "md_faxees_sent": null,
+        "md_s_called": null,
+        "emails_sent": null,
+        "open_rate": null,
+        "email_responses": null,
+        "beth_outgoing_calls": null,
+        "beth_incoming_calls": null,
+        "total_calls": null,
+        "discovery_call_booked": null,
+        "conversion_by": null,
+        "discovery_call_delivered": null,
+        "paid_virtual_delivered": null,
+        "virtual_revenue": null,
+        "per_visit": null,
+        "conversion_cd": null,
+        "in_person_visit": null,
+        "md_f_per_u_post_vv_tx_calls": null,
+        "pt_total_revenue": null,
+        "pt_ax": null,
+        "pt_tx": null,
+        "pt_ahs_ax": null,
+        "pct_of_total_ax_ahs": null,
+        "pt_ahs_tx_total": null,
+        "pt_ahs_ax_hip_and_knee_class": null,
+        "pt_ahs_tx_hip_and_knee_class": null,
+        "pt_pva_4_wk_avg": null,
+        "pt_available_appts": null,
+        "pt_total_available_hours_total": null,
+        "pt_total_available_hours_pt_only": null,
+        "pt_total_booked_hours": null,
+        "pt_arrived_appts": null,
+        "utilization_with_kines": null,
+        "utilization_without_kines": null,
+        "pt_tp_given": null,
+        "pt_tp_utilization": null,
+        "rmt_total_revenue": null,
+        "rmt_ax": null,
+        "rmt_tx": null,
+        "rmt_pva_4_wk_avg": null,
+        "rmt_available_slots": null,
+        "rmt_hours_available": null,
+        "rmt_booked_hours": null,
+        "rmt_arrived_slots": null,
+        "rmt_utilization": null,
+        "rmt_tp_given": null,
+        "rmt_tp_utilization": null,
+        "chiro_total_revenue": null,
+        "chiro_ax": null,
+        "chiro_tx": null,
+        "chiro_pva_4_wk_avg": null,
+        "chiro_available_slots": null,
+        "chiro_hours_available": null,
+        "chiro_booked_hours": null,
+        "chiro_arrived_slots": null,
+        "chiro_utilization": null,
+        "chiro_tp_given": null,
+        "chiro_tp_utilization": null,
+        "pelvic_health_total_revenue": null,
+        "pelvic_health_ax": null,
+        "pelvic_health_tx": null,
+        "pelvic_health_pva_4_wk_avg": null,
+        "true_pva_average": null,
+        "utilization_eg": null,
+        "pva_average": null,
+        "pelvic_health_available_slots": null,
+        "pelvic_health_arrived_slots": null,
+        "pelvic_health_utilization": null
+      }
+    }
+  ]
+}
